@@ -1,16 +1,5 @@
-# 02-git-github
+# Git Installation
 
-Phase 1 - Git and GitHub
+**Topics:** Installation and configuration
 
-| Branch | Topics |
-|---|---|
-| `01-git-installation` | Installation and configuration |
-| `02-git-init-clone` | init, clone |
-| `03-git-add-commit` | add, commit, status |
-| `04-git-branching` | Branch creation and switching |
-| `05-git-merge` | Merge and conflict resolution |
-| `06-git-rebase` | Rebase and cherry-pick |
-| `07-github-push-pull` | Push, pull, fetch |
-| `08-pull-requests` | PR creation and reviews |
-| `09-git-tags-releases` | Tags and releases |
-| `10-github-actions` | Basic workflow automation |
+Part of [02-git-github](../../tree/main).
